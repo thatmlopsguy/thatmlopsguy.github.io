@@ -207,9 +207,9 @@ icon = "images/tools/cilium.svg"
 url = "https://cilium.io"
 
 [[params.tools.items]]
-name = "Nvidia"
-icon = "images/tools/nvidia.svg"
-url = "https://pytorch.org"
+name = "VictoriaMetrics"
+icon = "images/tools/victoriametrics.svg"
+url = "https://victoriametrics.com"
 
 [[params.tools.items]]
 name = "MLflow"
@@ -292,9 +292,9 @@ icon = "images/tools/servicenow.svg"
 url = "https://www.servicenow.com/"
 
 [[params.tools.items]]
-name = "Hetzner"
-icon = "images/tools/hetzner.svg"
-url = "https://www.hetzner.com/"
+name = "gRPC"
+icon = "images/tools/grpc.svg"
+url = "https://grpc.io/"
 
 [[params.tools.items]]
 name = "RabbitMQ"
