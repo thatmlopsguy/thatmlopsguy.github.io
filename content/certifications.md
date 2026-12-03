@@ -87,3 +87,9 @@ and learn more about the skills and knowledge they represent.
 |   |   |   |   |
 |:-:|:-:|:-:|:-:|
 | <a href="https://drive.proton.me/urls/DBX5J9ZWSM#uUfEAwHi8V8o"><img src="/images/badges/litellm/litellm-gateway-course.png" alt="LiteLLM Gateway Course" width="120" height="120"></a> | <a href="https://drive.proton.me/urls/QRHV3GZ3MC#HwTzcAUlVCqJ"><img src="/images/badges/litellm/litellm-database-course.png" alt="LiteLLM Database Course" width="120" height="120"></a> |   |   |
+
+## Solo
+
+|   |   |   |   |
+|:-:|:-:|:-:|:-:|
+| <a href="https://www.credly.com/badges/faabe590-82a2-4ea9-9a49-53d2dc7edc1c/public_url"><img src="/images/badges/solo/kagent-and-agent-substrat.png" alt="Run sandboxed agents with kagent and agent-substrate" width="120" height="120"></a> |   |   |   |
