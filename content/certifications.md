@@ -97,4 +97,4 @@ and learn more about the skills and knowledge they represent.
 
 |   |   |   |   |
 |:-:|:-:|:-:|:-:|
-| <a href="https://www.credly.com/badges/faabe590-82a2-4ea9-9a49-53d2dc7edc1c/public_url"><img src="/images/badges/solo/kagent-and-agent-substrat.png" alt="Run sandboxed agents with kagent and agent-substrate" width="120" height="120"></a> |   |   |   |
+| <a href="https://www.credly.com/badges/faabe590-82a2-4ea9-9a49-53d2dc7edc1c/public_url"><img src="/images/badges/solo/kagent-and-agent-substrat.png" alt="Run sandboxed agents with kagent and agent-substrate" width="120" height="120"></a> | <a href="https://www.credly.com/badges/652340b5-889d-4927-8c79-f93eed16a660/public_url"><img src="/images/badges/solo/federate-mcp-servers-with-agentgateway.png" alt="Federate MCP Servers with agentgateway" width="120" height="120"></a> |   |   |
