@@ -731,6 +731,142 @@ img {
   margin: 3rem 0;
 }
 
+/* ===== Contributions ===== */
+.contributions-page .article-header {
+  margin-bottom: 0.75rem;
+}
+
+.contributions-page .article-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.contributions-intro {
+  max-width: 760px;
+}
+
+.contributions-intro p {
+  margin-bottom: 0;
+}
+
+.contributions-summary {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.contribution-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+}
+
+.contribution-stat strong {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+}
+
+.contribution-stat span,
+.contribution-count {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.contributions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 390px), 1fr));
+  gap: 1rem;
+}
+
+.contribution-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-secondary);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.contribution-card:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-2px);
+}
+
+.contribution-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.contribution-avatar {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.contribution-card-header h2 {
+  flex: 1;
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contribution-card-header h2 a {
+  color: var(--text-primary);
+}
+
+.contribution-card-header h2 a:hover {
+  color: var(--accent-blue);
+}
+
+.contribution-count {
+  flex: 0 0 auto;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 100px;
+}
+
+.contribution-list {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contribution-list li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border-subtle);
+  line-height: 1.5;
+}
+
+.contribution-list a {
+  color: var(--text-secondary);
+  font-size: 0.925rem;
+  text-decoration: none;
+}
+
+.contribution-list a:hover {
+  color: var(--text-primary);
+}
+
+.contribution-card-footer {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  text-align: right;
+}
+
+.contribution-card-footer a {
+  color: var(--accent-blue);
+  font-size: 0.85rem;
+}
+
 /* ===== Article Footer / Navigation ===== */
 .article-footer {
   display: flex;
