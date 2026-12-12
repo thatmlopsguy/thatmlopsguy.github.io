@@ -1,0 +1,33 @@
+projects:
+  - repository: OctopusDeploy/octodoctor-argocd
+    url: https://github.com/OctopusDeploy/octodoctor-argocd
+    pullRequests:
+      - title: "Fix: add config-file input and bump default version to v0.6.0"
+        url: https://github.com/OctopusDeploy/octodoctor-argocd/pull/27
+      - title: "chore: pin GitHub Actions to SHAs, raise Go requirement to 1.26.10, and add Dependabot"
+        url: https://github.com/OctopusDeploy/octodoctor-argocd/pull/17
+  - repository: dag-andersen/argocd-diff-preview
+    url: https://github.com/dag-andersen/argocd-diff-preview
+    pullRequests:
+      - title: "Fix: update dependencies in go.mod and go.sum to latest versions for eMudhra intermediate CA compromise"
+        url: https://github.com/dag-andersen/argocd-diff-preview/pull/510
+  - repository: agentshield-dev/agentshield
+    url: https://github.com/agentshield-dev/agentshield
+    pullRequests:
+      - title: "Update Go, Node.js and base images for eMudhra intermediate CA compromise"
+        url: https://github.com/agentshield-dev/agentshield/pull/9
+  - repository: quantumsys-dev/dynamic-secret-operator
+    url: https://github.com/quantumsys-dev/dynamic-secret-operator
+    pullRequests:
+      - title: "chore: update GitHub Actions and Dependabot configurations"
+        url: https://github.com/quantumsys-dev/dynamic-secret-operator/pull/77
+  - repository: apache/tika-helm
+    url: https://github.com/apache/tika-helm
+    pullRequests:
+      - title: "feat: add topologySpreadConstraints support in deployment"
+        url: https://github.com/apache/tika-helm/pull/24
+  - repository: asdf-vm/asdf-plugins
+    url: https://github.com/asdf-vm/asdf-plugins
+    pullRequests:
+      - title: "add argocd-image-updater plugin"
+        url: https://github.com/asdf-vm/asdf-plugins/pull/1026

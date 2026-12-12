@@ -1,0 +1,55 @@
+{{ define "main" }}
+<article class="section page-section contributions-page">
+  <div class="section-container content-container">
+    <header class="article-header">
+      <h1 class="article-title">{{ .Title }}</h1>
+    </header>
+    <div class="article-content contributions-intro">
+      {{ .Content }}
+    </div>
+    {{ with hugo.Data.contributions.projects }}
+    {{ $pullRequestCount := 0 }}
+    {{ range . }}
+    {{ $pullRequestCount = add $pullRequestCount (len .pullRequests) }}
+    {{ end }}
+    <section class="contributions-summary" aria-label="Contribution summary">
+      <div class="contribution-stat">
+        <strong>{{ $pullRequestCount }}</strong>
+        <span>merged pull requests</span>
+      </div>
+      <div class="contribution-stat">
+        <strong>{{ len . }}</strong>
+        <span>projects</span>
+      </div>
+    </section>
+    <div class="contributions-grid">
+      {{ range . }}
+      {{ $project := . }}
+      {{ $owner := index (split .repository "/") 0 }}
+      <article class="contribution-card">
+        <header class="contribution-card-header">
+          <img
+            class="contribution-avatar"
+            src="https://github.com/{{ $owner }}.png?size=80"
+            alt=""
+            width="48"
+            height="48"
+            loading="lazy">
+          <h2><a href="{{ .url }}" rel="noopener">{{ .repository }}</a></h2>
+          <span class="contribution-count">{{ len .pullRequests }} PR{{ if ne (len .pullRequests) 1 }}s{{ end }}</span>
+        </header>
+        <ul class="contribution-list">
+          {{ range .pullRequests }}
+          <li><a href="{{ .url }}" rel="noopener">{{ .title }}</a></li>
+          {{ end }}
+        </ul>
+        <footer class="contribution-card-footer">
+          <a href="{{ $project.url }}/pulls?q=is%3Apr%20is%3Amerged%20author%3Athatmlopsguy" rel="noopener">Merged PRs<span aria-hidden="true">&rarr;</span></a>
+        </footer>
+      </article>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

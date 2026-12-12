@@ -41,9 +41,14 @@ url = "/services"
 weight = 5
 
 [[menu.main]]
+name = "Contributions"
+url = "/contributions"
+weight = 6
+
+[[menu.main]]
 name = "More"
 url = "/more"
-weight = 6
+weight = 7
 
 [params]
 colortheme = "dark" # dark, light, white, or classic
