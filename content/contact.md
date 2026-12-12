@@ -33,6 +33,9 @@ The best way to get a hold of me is through email. You can email me below:
 printf "%s@%s.%s\n" tsilva pm me
 ```
 
+The address is formatted like this to keep away crawlers that send out spam.
+If you are a human you should easily be able to identify the correctly formatted address.
+
 I advocate the use of [Plain-text emails](https://useplaintext.email/).
 
 🚨 Please send me encrypted mails if possible. [Every bit of encrypted traffic increases the encrypted background noise
