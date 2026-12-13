@@ -63,7 +63,7 @@ Below is a list of Technologies (mostly open source frameworks, libraries and la
 - **Databases**: SQL - PostgreSQL, MySQL; NoSQL - MongoDB(Azure CosmosDB), Redis; VectorDB - Pinecone; OLAP - ClickHouse
 - **Operative Systems**: Linux (Debian, Fedora, Ubuntu, Amazon Linux, Talos)
 - **Cloud services**: AWS, GCP, Azure, Hetzner, Github, SonarQube, Jfrog, Chainguard
-- **Security & Compliance**: HashiCorp Vault, Trivy, Kyverno, Checkov, Snyk, Cosign, Cert-manager, Tetragon
+- **Security & Compliance**: Vault/OpenBao, External Secrets, Trivy, Grype, Kyverno, Checkov, Snyk, Cosign, Cert-manager, Tetragon
 - **Support & On-call**: PagerDuty, Datadog, ServiceNow, Jira
 
 ## 🌍 Working Arrangements
