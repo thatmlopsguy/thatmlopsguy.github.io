@@ -330,10 +330,10 @@ image = "images/badges/platformengineering/modern-devops.png"
 url = "https://www.virtualbadge.io/certificate-validator?credential=d55e8533-2a4d-4bac-b27d-f574d615470f"
 
 [[params.certifications.items]]
-name = "Introduction to AI/ML Toolkits with Kubeflow"
-issuer = "The Linux Foundation"
-image = "images/badges/linuxfoundation/lfs147.png"
-url = "https://www.credly.com/badges/28a91983-c672-44a0-8529-e85262a88f65/public_url"
+name = "Sandboxed agents with kagent and agent-substrate"
+issuer = "Solo.io"
+image = "images/badges/solo/kagent-and-agent-substrate.png"
+url = "https://www.credly.com/badges/faabe590-82a2-4ea9-9a49-53d2dc7edc1c/public_url"
 
 [[params.certifications.items]]
 name = "Understanding GitOps with Argo CD"
@@ -348,10 +348,10 @@ image = "images/badges/codefresh/gitops-at-scale.png"
 url = "https://www.credly.com/badges/00f3a021-a0ed-4363-a9e2-29d76d2ad9fb/public_url"
 
 [[params.certifications.items]]
-name = "Introduction to Backstage - Developer Portals Made Easy"
-issuer = "The Linux Foundation"
-image = "images/badges/linuxfoundation/lfs142.png"
-url = "https://www.credly.com/badges/6cb0c422-89f3-48d8-87c5-f7cf18a940cd/public_url"
+name = "Calico Operator - AWS Expert"
+issuer = "Tigera"
+image = "images/badges/tigera/calico-operator-aws-expert.png"
+url = "https://www.credly.com/badges/d4d90ac3-1093-48b5-97fb-391d9c85aebe/public_url"
 
 [[params.certifications.items]]
 name = "PromQL Zero to Hero Navigator"
