@@ -9,6 +9,9 @@
     <div class="actions">
       <a class="action" href="#work">Explore work {{ partial "arrow.html" 90 }}</a>
       <a class="text-link" href="{{ "services/" | relURL }}">My services {{ partial "arrow.html" -45 }}</a>
+      {{ with $p.projectsUrl }}
+      <a class="text-link" href="{{ . }}">GitHub {{ partial "arrow.html" -45 }}</a>
+      {{ end }}
     </div>
     {{ with $p.hero_badge }}
     <a class="availability" href="{{ $p.ctaUrl | default "hire" | relURL }}"><span><strong>{{ . }}</strong> · Ask about availability</span></a>
