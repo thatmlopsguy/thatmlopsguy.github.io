@@ -348,7 +348,7 @@ image = "images/badges/codefresh/gitops-at-scale.png"
 url = "https://www.credly.com/badges/00f3a021-a0ed-4363-a9e2-29d76d2ad9fb/public_url"
 
 [[params.certifications.items]]
-name = "Calico Operator - AWS Expert"
+name = "Calico Operator AWS Expert"
 issuer = "Tigera"
 image = "images/badges/tigera/calico-operator-aws-expert.png"
 url = "https://www.credly.com/badges/d4d90ac3-1093-48b5-97fb-391d9c85aebe/public_url"

@@ -1,17 +1,29 @@
-<footer class="site-footer">
-    <div class="footer-container">
-        <div class="footer-bottom">
-            <p>&copy; 2024-{{ now.Year }} {{ .Site.Copyright | default .Site.Title }} · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a>. Views are my own. Powered by <a href="https://gohugo.io/" rel="license noopener" target="_blank">Hugo</a></p>
-            <div class="footer-links-inline">
-                <a href="{{ "colophon/" | relURL }}">Colophon</a>
-                {{ with .Site.Params.sourceCodeUrl }}<a href="{{ . }}" rel="noopener" target="_blank">Source Code</a>{{ end }}
-                {{ if ne .Site.Params.rss false }}
-                <a href="{{ "index.xml" | absURL }}" class="rss-link" rel="alternate" type="application/rss+xml" title="RSS Feed">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="rss-icon"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>
-                    <span>RSS Feed</span>
-                </a>
-                {{ end }}
-            </div>
-        </div>
+{{- $cta := .Site.Params.ctaUrl | default "hire" -}}
+<footer class="footer">
+  <div class="wrap">
+    <div class="invitation">
+      <h2>Let’s talk.</h2>
+      <p>What’s slowing your platform down?</p>
+      <div class="invitation-actions">
+        <a class="action" href="{{ $cta | relURL }}">Start a conversation {{ partial "arrow.html" -45 }}</a>
+        {{ with .Site.Params.email }}<a class="text-link" href="mailto:{{ . }}">{{ . }}</a>{{ end }}
+      </div>
+      <svg class="coil" viewBox="-110 -110 220 220" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true">
+        {{- range $i := seq 0 11 }}
+        <ellipse rx="40" ry="100" transform="rotate({{ mul $i 15 }})"></ellipse>
+        {{- end }}
+      </svg>
     </div>
+    <div class="colophon">
+      <span>&copy; 2024–{{ now.Year }} {{ .Site.Copyright | default .Site.Title }} · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a> · Views are my own</span>
+      <nav aria-label="Footer">
+        <a href="{{ "posts/" | relURL }}">Articles</a>
+        <a href="{{ "colophon/" | relURL }}">Colophon</a>
+        {{ range .Site.Params.social }}<a href="{{ .link }}" rel="noopener me" target="_blank">{{ index (dict "github" "GitHub" "linkedin" "LinkedIn" "mastodon" "Mastodon") .name | default (.name | humanize) }}</a>{{ end }}
+        {{ with .Site.Params.sourceCodeUrl }}<a href="{{ . }}" rel="noopener" target="_blank">Source</a>{{ end }}
+        {{ if ne .Site.Params.rss false }}<a href="{{ "index.xml" | absURL }}" rel="alternate" type="application/rss+xml">RSS</a>{{ end }}
+      </nav>
+      <a href="#" class="to-top" aria-label="Back to top">{{ partial "arrow.html" -90 }}</a>
+    </div>
+  </div>
 </footer>

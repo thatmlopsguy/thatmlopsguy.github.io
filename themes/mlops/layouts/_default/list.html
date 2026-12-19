@@ -1,45 +1,38 @@
 {{ define "main" }}
-<section class="section page-section">
-  <div class="section-container content-container">
-    <div class="page-header-flex">
-      <h1>{{ .Title }}</h1>
-      {{ if ne .Site.Params.rss false }}
-      {{ with .OutputFormats.Get "rss" }}
-      <a href="{{ .Permalink }}" class="rss-btn" title="Subscribe to {{ $.Title }} RSS Feed" aria-label="RSS Feed">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="rss-icon"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>
-        <span>RSS Feed</span>
-      </a>
-      {{ end }}
-      {{ end }}
-    </div>
-    {{ .Content }}
-
-    {{ $pages := .Pages }}
-    {{ if $pages }}
-    <div class="posts-list">
-      {{ range $pages.ByDate.Reverse }}
-      <a href="{{ .Permalink }}" class="post-card">
-        <div class="post-meta">
-          {{ if not .Date.IsZero }}
-          <time datetime="{{ .Date.Format " 2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-          {{ end }}
-          {{ if $.Site.Params.showReadTime }}
-          <span class="read-time">{{ math.Round (div (countwords .Content) 200.0) }} min read</span>
-          {{ end }}
-        </div>
-        <h3 class="post-title">{{ .Title }}</h3>
-        <p class="post-excerpt">{{ .Summary | plainify | truncate 150 }}</p>
-        {{ with .Params.tags }}
-        <div class="post-tags">
-          {{ range first 3 . }}
-          <span class="tech-tag">{{ . }}</span>
-          {{ end }}
-        </div>
-        {{ end }}
-      </a>
-      {{ end }}
-    </div>
+<header class="masthead wrap">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <div>
+    {{ with .Description }}<p class="page-lead">{{ . }}</p>{{ end }}
+    {{ if ne .Site.Params.rss false }}
+    {{ with .OutputFormats.Get "rss" }}
+    <a href="{{ .Permalink }}" class="text-link" title="Subscribe to {{ $.Title }}">RSS feed {{ partial "arrow.html" -45 }}</a>
+    {{ end }}
     {{ end }}
   </div>
+</header>
+
+<section class="wrap list-body">
+  {{ with .Content }}<div class="prose list-intro">{{ . }}</div>{{ end }}
+
+  {{ with .Pages }}
+  <div class="rows">
+    {{ range .ByDate.Reverse }}
+    <a href="{{ .RelPermalink }}" class="row">
+      <span class="row-meta">
+        {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>{{ end }}
+        {{ if and $.Site.Params.showReadTime (gt .ReadingTime 0) }}<span>{{ .ReadingTime }} min read</span>{{ end }}
+      </span>
+      <div>
+        <h3>{{ .Title }}</h3>
+        {{ with .Summary }}<p>{{ . | plainify | truncate 160 }}</p>{{ end }}
+        {{ with .Params.tags }}
+        <ul class="tags">{{ range first 3 . }}<li>{{ . }}</li>{{ end }}</ul>
+        {{ end }}
+      </div>
+      {{ partial "arrow.html" -45 }}
+    </a>
+    {{ end }}
+  </div>
+  {{ end }}
 </section>
 {{ end }}

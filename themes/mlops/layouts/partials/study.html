@@ -1,0 +1,11 @@
+{{- /* Line-art "study" made of rotated ellipses; pass a dict with seed (int) and size. */ -}}
+{{- $seed := .seed | default 0 -}}
+{{- $size := .size | default 124 -}}
+{{- $step := add 12 (mul (mod $seed 4) 5) -}}
+{{- $count := add 5 (mod $seed 3) -}}
+{{- $ry := add 45 (mul (mod $seed 2) 10) -}}
+<svg class="study" width="{{ $size }}" height="{{ $size }}" viewBox="-66 -66 132 132" fill="none" stroke="currentColor" aria-hidden="true">
+  {{- range $i := seq 0 (sub $count 1) }}
+  <ellipse rx="25" ry="{{ $ry }}" transform="rotate({{ add (mul $seed 23) (mul $i $step) }})"></ellipse>
+  {{- end }}
+</svg>
