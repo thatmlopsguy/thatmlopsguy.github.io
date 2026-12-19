@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🔔 Subscribe
+# Subscribe
 
 This page lists all the way to subscribe to my content.
 

@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 📍 Where
+# Where
 
 This is my where page 📍, showing where in this world I am right now.
 

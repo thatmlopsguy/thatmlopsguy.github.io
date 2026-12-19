@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🗐 Pages
+# Pages
 
 Slash pages are a set of commonly named pages often found on the indie web.
 Check out [slash pages](https://slashpages.net/) for the canonical source.

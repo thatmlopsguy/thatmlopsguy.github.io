@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🧩 Interests
+# Interests
 
 This is an interests page, inspired by [Chris Burnell’s post](https://chrisburnell.com/note/slash-interests/).
 

@@ -4,12 +4,12 @@ draft = false
 toc = false
 +++
 
-# 🪧 Colophon
+# Colophon
 
 A colophon is a statement at the end of a book, typically with a printer’s emblem, giving information about its authorship
 and printing. Hence the name of this page that explains how this blog is built.
 
-## 📝 About This Site
+## About This Site
 
 This is my personal website, please do note that these articles do not reflect or are based on work, opinions or policies
 of any of my (previous) employers. Any resemblance to reality is pure coincidence. This site started in 2024 as a playground
@@ -25,7 +25,7 @@ The purpose has stayed the same throughout:
 - An informal portfolio: showing what I think about and how I approach problems
 - A writing exercise: I believe communication is a skill worth keeping sharp (“Listen to understand, speak to be understood”)
 
-## 🔒 Privacy Policy
+## Privacy Policy
 
 I designed this website with the privacy of readers in mind. I don't want to collect any information
 that I do not need to serve pages on this website. It uses no cookies and has no analytics.
@@ -54,13 +54,13 @@ visitor data transmitted by the browser with data from other sources.
 
 For more information on GitHub’s privacy policy, please visit `https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement`.
 
-## 📮 Comments
+## Comments
 
 I don't like comments section on personal webpages or blogs and even if they works as expected,
 creates another maintenance burden for the owner.
 So, no comments section but you can always [contact me](contact.md) to share your thoughts.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 All the text on this website is free as in freedom unless stated otherwise. This means you can use
 it in any way you want, you can copy it, change it the way you like and republish it, as long as you

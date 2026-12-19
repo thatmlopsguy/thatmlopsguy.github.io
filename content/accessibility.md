@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🐕‍🦺 Accessibility
+# Accessibility
 
 Making this website accessible to all.
 

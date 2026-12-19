@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🖋️ Quotes
+# Quotes
 
 Random quotes collected from various sources
 

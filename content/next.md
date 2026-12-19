@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# ➡️ Next
+# Next
 
 Inspired by Capjames’ [post](https://jamesg.blog/2024/02/19/personal-website-ideas/), Shellsharksi’s
 [checklist](https://shellsharks.com/notes/2023/08/15/website-component-checklist) and Snarfed’s

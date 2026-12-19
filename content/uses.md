@@ -4,12 +4,12 @@ draft = false
 toc = false
 +++
 
-# 💻 Uses
+# Uses
 
 Inspired by [many pages out there](https://uses.tech/), I've put together this page detailing some of the important tools
 I use for those that may be interested.
 
-## 🧮 Development
+## Development
 
 My personal operating system of choice is Arch Linux because it’s very easy to work with, simple, and incredibly up-to-date.
 I’ve used it since somewhere around 2015.
@@ -37,7 +37,7 @@ Some of them that I want to give a shout-out to, in rapid fire:
 
 Check my [dotfiles](https://github.com/thatmlopsguy/dotfiles).
 
-## 🎲 Miscellaneous
+## Miscellaneous
 
 - [i3wm](https://i3wm.org/): keyboard-driven and tiling window manager.
 - [Firefox](https://mozilla.org/firefox): I have a privacy-hardened setup with a custom `user.js` and
@@ -53,7 +53,7 @@ certain Youtube channels, and changelogs for software I keep track of. I mostly 
 - [pass](https://www.passwordstore.org/): password manager with [pass otp](https://github.com/tadfisher/pass-otp) extension.
 - [buku](https://github.com/jarun/buku): bookmark manager.
 
-## 💳 Services
+## Services
 
 - [NextDNS](https://nextdns.io/): a privacy-focused, set it and forget it DNS service. I use their security features on my home network
 and a profile with strict ad-blocking rules on all of my devices.

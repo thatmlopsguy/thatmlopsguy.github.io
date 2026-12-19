@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🎬 Media
+# Media
 
 I usually avoid to watch all the trendy TV series on Neflix (and similar platforms), because of
 [Digital Restrictions Management (DRM)](http://defectivebydesign.org/). For technical users I recommend

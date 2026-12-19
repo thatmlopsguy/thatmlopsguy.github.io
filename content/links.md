@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🔗 Links
+# Links
 
 Perhaps you are on this page because you are down an hour-long rabbit hole exploring blogs.
 

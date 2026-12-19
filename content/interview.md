@@ -4,14 +4,14 @@ draft = false
 toc = false
 +++
 
-# 🎙️ Interviews FAQs
+# Interviews FAQs
 
 Interesting or habitual questions I've been asked during job interviews.
 
 This page is also inspired by [Manual of Me][manual], and aims to be a guide for colleagues in
 how to best work with me.
 
-## 🤝 Introduction questions
+## Introduction questions
 
 ### Why should I hire you? What makes you different from other candidates?
 
@@ -69,7 +69,7 @@ or hyped libraries and frameworks.
 2. Register and trace all the errors, so they can be replicated later
 3. Fully automate all processes, remove the human factor always that's possible
 
-## 🏢 Company culture
+## Company culture
 
 ### How do you expect your boss should be?
 
@@ -122,20 +122,20 @@ so everybody can be able to focus on their knowledge area.
 - Co-workers are technically as good as me or better, so I can be able to learn from them, or they have
   initiative and are eager to learn and improve themselves.
 
-## 👨 Personal questions
+## Personal questions
 
 ### Do you currently have a job? What do you like and dislike about it?
 
 Currently I'm working as *Cloud Engineer* as my main job.
 
-#### 👍 Likes
+#### Likes
 
 - remote work
 - lots of schedule flexibility
 - over average payment
 - interesting new technologies
 
-#### 👎 Dislikes
+#### Dislikes
 
 - legacy code and design decisions, and almost no time to fix them
 - complex architectures with lots of inter-dependencies between projects
@@ -167,7 +167,7 @@ current job, so only I would reject a job offer if the tasks I would be involved
 enough, or the final salary difference with my current job would not compensate the change, so it's better
 that we discuss these topics in the first interview to don't waste everybody time.
 
-### What are my working Hours
+### What are my working hours
 
 You'll almost definitely be able to find me online between the following hours (Europe/London timezone):
 

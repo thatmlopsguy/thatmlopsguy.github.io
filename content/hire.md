@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🤝 Let's work together
+# Let's work together
 
 I have been working professionally as a data scientist and machine learning engineer since 2016, working
 across a wide range of technologies, platforms, and teams. I found my passion in properly delivering
@@ -43,13 +43,13 @@ for excellence in my work. I prefer remote work.
 
 Check the **[FAQ](interview.md)** that answers habitual questions I've been asked during job interviews.
 
-## 📋 Experience highlights
+## Experience highlights
 
 - Built and maintained production Kubernetes clusters with autoscaling and multi‑environment promotion
 - Migrated manual deployments to GitOps, reducing change failure rate and lead time for changes
 - Reduced AWS and Azure costs by improving capacity planning
 
-## 🔧 Skills and Competencies
+## Skills and Competencies
 
 Below is a list of Technologies (mostly open source frameworks, libraries and languages) I regularly use and enjoy working with:
 
@@ -66,7 +66,7 @@ Below is a list of Technologies (mostly open source frameworks, libraries and la
 - **Security & Compliance**: Vault/OpenBao, External Secrets, Trivy, Grype, Kyverno, Checkov, Snyk, Cosign, Cert-manager, Tetragon
 - **Support & On-call**: PagerDuty, Datadog, ServiceNow, Jira
 
-## 🌍 Working Arrangements
+## Working Arrangements
 
 - **Remote-first**: Experienced with distributed teams and async communication
 - **Time zones**: Based in Portugal (UTC), flexible with European and some US hours

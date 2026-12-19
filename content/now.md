@@ -4,13 +4,13 @@ draft = false
 toc = false
 +++
 
-# 📍 Now
+# Now
 
 What I’m doing now.
 
 This is a [now page](https://nownownow.com/), and if you have your own site, you should [make one, too](https://nownownow.com/about).
 
-## 🌱 Life
+## Life
 
 I need to improve quality of life, so I’m trying to:
 
@@ -18,7 +18,7 @@ I need to improve quality of life, so I’m trying to:
 - (re)Focusing on my wellbeing and a healthy lifestyle.
 - Journaling my life.
 
-## 💼 Work
+## Work
 
 - Breaking things as a Cloud/DevOps/MLOps engineer.
 - Remote work, work anywhere.

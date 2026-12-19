@@ -4,7 +4,7 @@ draft = true
 toc = false
 +++
 
-# 🧑‍🏫 Mentoring
+# Mentoring
 
 You're seeking mentoring. Do you need personalized one-on-one guidance as an early or mid-career
 professional? I offer mentoring sessions in various areas of cloud architecture, platform engineering,

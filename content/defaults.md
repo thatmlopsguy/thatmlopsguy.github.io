@@ -4,6 +4,6 @@ draft = false
 toc = false
 +++
 
-# ✅ Defaults
+# Defaults
 
 See [uses](uses.md)

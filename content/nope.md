@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 👎 Nope
+# Nope
 
 Things I don't want like, inspired by [Nope's Jack Baty](https://baty.net/nope/).
 

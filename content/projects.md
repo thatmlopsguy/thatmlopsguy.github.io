@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 👨‍💻 Projects
+# Projects
 
 I’ve worked on a bunch of different things over the years. This is a small list of projects I have done during the last years.
 

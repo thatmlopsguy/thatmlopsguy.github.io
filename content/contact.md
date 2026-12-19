@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# ☎️ Contact
+# Contact
 
 I’m happy that you’re thinking about reaching out! If you’re at a loss of words to say, feel free to engage
 me on my [interests](interests.md).
@@ -25,7 +25,7 @@ I usually respond promptly, but please don’t take it personally if there is a 
 [VSRE](http://vsre.info/) and [Crocker’s rules](http://sl4.org/crocker.html). In other words, you don’t need to
 “break the ice” (but feel free to do so anyway!) and you can go directly to the purpose of your message.
 
-## ✉️ Email
+## Email
 
 The best way to get a hold of me is through email. You can email me below:
 
@@ -58,7 +58,7 @@ Key fingerprint = 04EF B891 FCB4 475C F00F  C665 74A6 1A5A 8EFF EC72
 
 If you’re concerned about email metadata, feel free to send me a [Signal](https://www.signal.org/) message instead (see below).
 
-## 💬 Instant Messaging
+## Instant Messaging
 
 Signal is my messaging app of choice. It's a fantastic tool that I've been using for years.
 It uses the [gold standard of encryption](https://www.signal.org/docs/),
@@ -72,7 +72,7 @@ you can contact me without having to share phone numbers. Click [**here to messa
 <img src="/images/signal_qrcode.png" alt="image" style="width:200px;height:auto;">
 </div>
 
-## 🌍 Elsewhere
+## Elsewhere
 
 Nothing else except those. I'm not on any social networks, not on Facebook, not on LinkedIn, not on
 Twitter, IRC, Mastodon, etc. If somebody claims to be me, chances are it’s not actually me. Visit my [verify](verify.md)

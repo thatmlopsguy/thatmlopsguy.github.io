@@ -3,7 +3,7 @@ title = 'Predictions'
 draft = false
 +++
 
-# 🔮 Predictions
+# Predictions
 
 This is my predictions page. Read my [blog post](posts/predictions.md) about why I create this page.
 
@@ -31,7 +31,7 @@ Each line is a prediction that follows the pattern: [year of the prediction] Sta
 - [ ] [2025] Decline in urban water availability in most parts of the world [(actuaries25)][8], [(who25)][15].
 - [ ] [2025] Lake Mead will reach "dead pool" status during the early 2040s. At this critical point, the water level will drop below elevation 273m, rendering the dam unable to physically release water downstream to California, Arizona, and Mexico. Prolonged dead pool condition in late 2040s. See [graph](https://graphs.water-data.com/lakemead/).
 
-## on biodiversity
+## On biodiversity
 
 - [ ] [2024] By mid century, some large mammals species like Elephant, Lions, Gorillas will be extinct from natural habitats. You can check the [Living Planet Index (LPI)](https://www.livingplanetindex.org/).
 - [ ] [2025] By mid century, more than 90% of the world's coral reefs will be extinct.

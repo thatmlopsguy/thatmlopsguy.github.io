@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 📖 Guestbook
+# Guestbook
 
 A guestbook, also known as a visitor book or sign-in sheet, is a traditional method of recording visitors'
 names and sometimes other information such as their comments or the date they visited.

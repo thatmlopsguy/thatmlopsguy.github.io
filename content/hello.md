@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 👋 Hello
+# Hello
 
 This is my Hello page, a concept [popularized by Alastar Johnson](https://alastairjohnston.com/introducing-hello-pages/).
 

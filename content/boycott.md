@@ -4,11 +4,11 @@ draft = false
 toc = false
 +++
 
-# 🛑 Boycott
+# Boycott
 
 This is a list of companies I boycott and why.
 
-## 🏢 Companies
+## Companies
 
 ### LG Electronics Inc. (066570.KS)
 
@@ -42,7 +42,7 @@ Subsidiaries: Braintree, Venmo, Honey and Zettle.
 
 - [Reverse Engineering TicketMaster's Rotating Barcodes (SafeTix)](https://conduition.io/coding/ticketmaster/)
 
-## 🌐 Resources
+## Resources
 
 - [Consumer Rights Wiki](https://consumerrights.wiki/Main_Page) by Louis Rossmann
 - [GDPR Enforcement Tracker](https://www.enforcementtracker.com/)

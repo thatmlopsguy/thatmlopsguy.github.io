@@ -4,7 +4,7 @@ draft = false
 toc = false
 +++
 
-# 🏅 Certificates and Badges
+# Certificates and Badges
 
 These are some of the certifications and badges I have earned over the years, demonstrating my expertise in various areas
 of cloud architecture, platform engineering, and DevOps practices. You can click on each badge to verify its authenticity
