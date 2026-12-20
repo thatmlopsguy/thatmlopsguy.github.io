@@ -43,3 +43,4 @@ Here is my take with a few additional items that might catch on.
 - [`/uses`](uses.md): tools, software, and gear that power my daily workflow
 - [`/verify`](verify.md): information to confirm my identity across various platforms
 - [`/where`](where.md): where I am right now
+- [`/work`](work/): companies I have worked with and highlights from each role

@@ -6,22 +6,16 @@ toc = false
 
 # Let's work together
 
-I have been working professionally as a data scientist and machine learning engineer since 2016, working
-across a wide range of technologies, platforms, and teams. I found my passion in properly delivering
-code and creating a stable and capable infrastructure for it.
-I wanted to expose myself to a wider variety of projects and became a cloud engineer (sometimes I call myself
-a cloud architect or a DevOps engineer) and freelancer.
+I have been working professionally as a machine learning engineer since 2016, working across a wide range of
+technologies, platforms, and teams. I found my passion in properly delivering code and creating a stable and
+capable infrastructure for it. I wanted to expose myself to a wider variety of projects and became a cloud
+engineer (sometimes I call myself a cloud architect or a DevOps engineer) and freelancer.
 
 Over the years, I’ve specialized in backend development, infrastructure, and open-source systems.
 I'm specializing in container orchestration and multi-cloud architecture. My expertise centers around
 Kubernetes implementation and optimization, complemented by extensive experience with both Azure and AWS
 platforms. In the last years, I’ve also taken on technical leadership roles: helping teams ship clean,
 scalable systems while mentoring developers and aligning architecture with business goals.
-
-Most of my coding experience is with Python, simply because it was the language I used at my first job.
-I started with flask, but then I discovered FastAPI which quickly became my favorite framework.
-I have a wide variety of experience with different machine learning frameworks and databases, though I
-am very open to learning new technologies.
 
 I can work well in a team setting, in a leadership role, or as a solo developer. I have a strong background
 in backend development, software architecture, DevOps, site reliability engineering, and platform engineering.

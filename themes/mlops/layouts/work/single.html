@@ -1,0 +1,40 @@
+{{ define "main" }}
+<article class="reading wrap work">
+  <header>
+    <a class="text-link back" href="{{ .CurrentSection.RelPermalink }}">{{ partial "arrow.html" 180 }} Browse work</a>
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="work-lead">{{ . }}</p>{{ end }}
+    <dl class="work-facts">
+      {{ with .Params.role }}<div><dt>Role</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with .Params.period }}<div><dt>Period</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with .Params.website }}<div><dt>Website</dt><dd><a href="{{ . }}" target="_blank" rel="noopener">{{ strings.TrimPrefix "www." (urls.Parse .).Host }}</a></dd></div>{{ end }}
+    </dl>
+    {{ with .Fragments.Headings }}
+    <nav class="work-nav" aria-label="Highlights">
+      <ul>
+        {{ range . }}{{ range .Headings }}
+        <li><a href="#{{ .ID }}">{{ .Title | plainify }}</a></li>
+        {{ end }}{{ end }}
+      </ul>
+    </nav>
+    {{ end }}
+  </header>
+  <div class="prose">
+    {{ .Content }}
+  </div>
+  {{ with .Params.tags }}
+  <footer class="work-stack">
+    <h2>Technologies</h2>
+    <ul class="tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+  </footer>
+  {{ end }}
+  <nav class="pager" aria-label="More work">
+    {{ with .NextInSection }}
+    <a href="{{ .RelPermalink }}" class="pager-prev"><span>{{ partial "arrow.html" 180 }} Newer</span><strong>{{ .Title }}</strong></a>
+    {{ end }}
+    {{ with .PrevInSection }}
+    <a href="{{ .RelPermalink }}" class="pager-next"><span>Earlier {{ partial "arrow.html" 0 }}</span><strong>{{ .Title }}</strong></a>
+    {{ end }}
+  </nav>
+</article>
+{{ end }}

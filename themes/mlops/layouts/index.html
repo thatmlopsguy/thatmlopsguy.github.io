@@ -43,7 +43,7 @@
   {{ with .years_experience }}<a href="{{ "hire/" | relURL }}"><strong>{{ . }}</strong><span>Years experience</span></a>{{ end }}
   {{ with .certifications }}<a href="{{ "certifications/" | relURL }}"><strong>{{ . }}</strong><span>Certifications</span></a>{{ end }}
   {{ with .articles }}<a href="{{ "posts/" | relURL }}"><strong>{{ . }}</strong><span>Articles</span></a>{{ end }}
-  {{ with .industries }}<a href="{{ "hire/" | relURL }}"><strong>{{ . }}</strong><span>Industries</span></a>{{ end }}
+  {{ with .industries }}<a href="{{ "work/" | relURL }}"><strong>{{ . }}</strong><span>Industries</span></a>{{ end }}
 </section>
 {{ end }}
 
@@ -52,12 +52,16 @@
   <div class="wrap chapter">
     <div class="section-top">
       <h2 id="selected">Selected work</h2>
-      <a href="{{ "hire/" | relURL }}" class="text-link">Experience {{ partial "arrow.html" 0 }}</a>
+      <a href="{{ "work/" | relURL }}" class="text-link">Experience {{ partial "arrow.html" 0 }}</a>
     </div>
     {{ with .subtitle }}<p class="section-lead">{{ . }}</p>{{ end }}
     {{ range $i, $s := .items }}
     {{ $host := strings.TrimPrefix "www." (urls.Parse $s.url).Host }}
+    {{ if $s.page }}
+    <a href="{{ $s.page | relURL }}" class="entry">
+    {{ else }}
     <a href="{{ $s.url }}" class="entry" target="_blank" rel="noopener">
+    {{ end }}
       {{ partial "study.html" (dict "seed" $i) }}
       <div>
         <h3>{{ $s.name }}</h3>

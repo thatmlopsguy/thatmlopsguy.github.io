@@ -1,0 +1,27 @@
+{{ define "main" }}
+<header class="masthead wrap">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Description }}<p class="page-lead">{{ . }}</p>{{ end }}
+</header>
+
+<section class="wrap list-body">
+  {{ with .Content }}<div class="prose list-intro">{{ . }}</div>{{ end }}
+  <div class="rows">
+    {{ range .Pages.ByDate.Reverse }}
+    <a href="{{ .RelPermalink }}" class="row">
+      <span class="row-meta">
+        {{ with .Params.period }}<span>{{ . }}</span>{{ end }}
+      </span>
+      <div>
+        <h3>{{ .Title }}</h3>
+        {{ with .Params.role }}<p>{{ . }}</p>{{ end }}
+        {{ with .Params.tags }}
+        <ul class="tags">{{ range first 4 . }}<li>{{ . }}</li>{{ end }}</ul>
+        {{ end }}
+      </div>
+      {{ partial "arrow.html" -45 }}
+    </a>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

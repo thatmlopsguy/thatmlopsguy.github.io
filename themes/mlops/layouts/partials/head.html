@@ -5,7 +5,8 @@
 <meta name="theme-color" content="#f9fafb">
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="preload" href="{{ "fonts/hanken-grotesk-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+{{ $styleVersion := os.ReadFile "themes/mlops/static/css/style.css" | crypto.SHA256 }}
+<link rel="stylesheet" href="{{ printf "css/style.css?v=%s" $styleVersion | relURL }}">
 {{ if ne .Site.Params.rss false }}
 {{ with .OutputFormats.Get "rss" }}
 <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Site.Title }}">
