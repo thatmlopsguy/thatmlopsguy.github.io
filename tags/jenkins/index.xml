@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Jenkins | That MLOps Guy</title><link>https://thatmlopsguy.github.io/tags/jenkins/</link><description>Recent content in Jenkins on That MLOps Guy</description><generator>Hugo -- gohugo.io</generator><language>en-us</language><copyright>That MLOps Guy</copyright><lastBuildDate>Wed, 01 Sep 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://thatmlopsguy.github.io/tags/jenkins/index.xml" rel="self" type="application/rss+xml"/><item><title>Fraunhofer AICOS</title><link>https://thatmlopsguy.github.io/work/fraunhofer-aicos/</link><pubDate>Wed, 01 Sep 2021 00:00:00 +0000</pubDate><guid isPermaLink="true">https://thatmlopsguy.github.io/work/fraunhofer-aicos/</guid><category>Azure</category><category>Kubernetes</category><category>Kubeflow</category><category>Slurm</category><category>Jenkins</category><category>GitHub Actions</category><category>Python</category><category>MLflow</category><category>FastAPI</category><category>Streamlit</category><category>DVC</category><description>GPU clusters I managed Slurm-based Linux HPC and Kubernetes clusters for multi-disciplinary teams, supporting GPU-intensive workloads across 10+ concurrent projects. This covered GPU partitioning, workload scheduling and capacity planning.
+Model zoo I built an internal model zoo with a Streamlit frontend and a FastAPI backend that showcased more than 10 ML projects.
+Federated learning I developed a federated learning system with differential privacy for glaucoma detection. Edge clients ran on Nvidia Jetson devices and the server on Azure, keeping healthcare data secure.</description><content:encoded><![CDATA[<h2 id="gpu-clusters">GPU clusters</h2>
+<p>I managed Slurm-based Linux HPC and Kubernetes clusters for multi-disciplinary teams, supporting GPU-intensive workloads across 10+ concurrent projects. This covered GPU partitioning, workload scheduling and capacity planning.</p>
+<h2 id="model-zoo">Model zoo</h2>
+<p>I built an internal model zoo with a Streamlit frontend and a FastAPI backend that showcased more than 10 ML projects.</p>
+<h2 id="federated-learning">Federated learning</h2>
+<p>I developed a federated learning system with differential privacy for glaucoma detection. Edge clients ran on Nvidia Jetson devices and the server on Azure, keeping healthcare data secure.</p>
+<h2 id="pose-estimation">Pose estimation</h2>
+<p>I created a real-time pose estimation system with MediaPipe and WebRTC that gave automated posture feedback, helping patients do rehabilitation exercises more accurately.</p>
+<h2 id="defect-detection">Defect detection</h2>
+<p>I implemented an end-to-end MLOps pipeline for ceramic defect detection using computer vision and audio analysis, reaching 95% detection accuracy in manufacturing environments.</p>
+<h2 id="mentoring">Mentoring</h2>
+<p>I mentored and trained 5+ junior data scientists, establishing ML best practices and code review processes that improved team productivity.</p>
+]]></content:encoded></item></channel></rss>

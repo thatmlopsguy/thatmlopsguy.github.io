@@ -1000,6 +1000,81 @@ pre code {
   margin-right: 1.25rem;
 }
 
+/* ===== Work ===== */
+.work-lead {
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+  font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+}
+
+.work-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1.25rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.work-facts dt {
+  margin-bottom: 0.2rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.work-facts dd {
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.work-facts a {
+  color: var(--blue);
+}
+
+.work-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.work-nav a {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--rule);
+  border-radius: 100px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.work-nav a:is(:hover, :focus-visible) {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.work .prose h2 {
+  scroll-margin-top: 2rem;
+}
+
+.work-stack {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+
+.work-stack h2 {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 /* ===== Prose ===== */
 .prose {
   color: var(--text-secondary);
