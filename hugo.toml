@@ -321,6 +321,26 @@ name = "Istio"
 icon = "images/tools/istio.svg"
 url = "https://istio.io/"
 
+[[params.tools.items]]
+name = "KEDA"
+icon = "images/tools/keda.svg"
+url = "https://keda.sh/"
+
+[[params.tools.items]]
+name = "Ray"
+icon = "images/tools/ray.svg"
+url = "https://www.ray.io/"
+
+[[params.tools.items]]
+name = "Dapr"
+icon = "images/tools/dapr.svg"
+url = "https://dapr.io/"
+
+[[params.tools.items]]
+name = "Langfuse"
+icon = "images/tools/langfuse.svg"
+url = "https://www.langfuse.com/"
+
 [params.certifications]
 subtitle = """
   These certifications reflect my commitment to keeping pace with evolving cloud platforms, Kubernetes,

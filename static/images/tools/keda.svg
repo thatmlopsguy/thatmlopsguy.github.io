@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="625px" height="625px" version="1.1" viewBox="20 34 586 558" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+ <desc>Created with Sketch.</desc>
+ <defs>
+  <linearGradient id="linearGradient-1" x1="50%" x2="50%" y2="100%">
+   <stop stop-color="#719BEA" offset="0"/>
+   <stop stop-color="#5478E0" offset="1"/>
+  </linearGradient>
+  <polygon id="path-2" points="0 78 96 78 48 0"/>
+ </defs>
+ <g id="Icon" fill="none" fill-rule="evenodd">
+  <g transform="translate(20 34)">
+   <g id="k8s-icon-1" transform="translate(16 18)" fill-rule="nonzero" stroke="url(#linearGradient-1)" stroke-width="30">
+    <g id="Kubernetes_Logo_Hrz_lockup_REV">
+     <path id="Shape" d="m486.24 120.9c-1.8679-5.4341-6.2802-10.347-12.362-13.628l-191.11-90.559-0.11486-0.056847c-2.0663-1.0227-5.0742-1.5481-9.028-1.5481-3.5535 0-5.1416 0.023463-6.969 0.12987-1.4876 0.08662-2.7639 0.2236-3.8494 0.41134l-189.72 90.516-0.1685 0.079111c-5.4204 2.5039-9.1026 6.9388-10.505 12.782l-46.938 203.82c-1.026 6.2357 0.41246 12.438 4.1217 17.744l131.48 161c4.9386 4.6466 11.782 7.7277 18.281 8.2082h211.1l0.8175 0.089914c5.8002 0.63795 11.325-1.8795 15.162-7.0585l0.2109-0.28469 132.26-161.95c3.649-5.2211 5.2647-11.558 4.6456-18.177l-47.313-201.51z"/>
+    </g>
+   </g>
+   <g id="Keda" transform="translate(125 243)">
+    <g id="Group-2" transform="translate(251 13)">
+     <mask id="mask-3" fill="white">
+      <use xlink:href="#path-2"/>
+     </mask>
+     <use id="Path-2" fill="#326DE6" fill-rule="nonzero" xlink:href="#path-2"/>
+    </g>
+    <path id="KEDA" d="m49.731 89.971-23.866-41.13-7.1997 7.0692v34.061h-18.666v-89.971h18.666v29.048l27.332-29.048h25.199l-32.665 35.217 33.465 54.754h-22.266zm103.74-89.971v17.994h-62.264v-17.994h62.264zm-62.264 52.698v-17.994h51.598v17.994h-51.598zm0 37.402v-17.994h61.864v17.994h-61.864zm81.471-90.1h26.399c6.2664 0 12.399 1.1568 18.132 3.4703 5.5997 2.3136 10.533 5.5268 14.799 9.6398 4.3998 4.2415 7.733 8.9971 9.9995 14.395 2.5332 5.5268 3.7332 11.439 3.7332 17.48 0 6.1695-1.1999 12.082-3.7332 17.609-2.2666 5.3983-5.5997 10.154-9.9995 14.267-4.2665 4.113-9.1996 7.4548-14.799 9.6398-5.7331 2.4421-11.866 3.5989-18.132 3.5989h-18.799v-0.12853h-7.5996v-89.971zm18.666 72.106h7.733c15.466 0 27.999-12.21 27.999-27.12 0-14.91-12.533-26.991-27.999-26.991h-7.733v54.111zm106.54-72.106h5.4664l44.131 90.1h-20.666l-26.665-54.754-28.932 54.754h-20.932l47.598-90.1z" fill="#326DE6"/>
+    <polygon id="Path" points="302 40 296.57 77.5 313.97 77.5 284.96 130 290.4 92.5 273 92.5" fill="#fff"/>
+   </g>
+   <g id="nodes" fill="#326DE6" fill-rule="nonzero">
+    <circle id="Oval-2" cx="418" cy="519" r="39"/>
+    <circle id="Oval-2" cx="176" cy="519" r="39"/>
+    <circle id="Oval-2" cx="287" cy="39" r="39"/>
+    <circle id="Oval-2" cx="498" cy="131" r="39"/>
+    <circle id="Oval-2" cx="80" cy="131" r="39"/>
+    <circle id="Oval-2" cx="547" cy="350" r="39"/>
+    <circle id="Oval-2" cx="39" cy="350" r="39"/>
+   </g>
+  </g>
+ </g>
+</svg>
