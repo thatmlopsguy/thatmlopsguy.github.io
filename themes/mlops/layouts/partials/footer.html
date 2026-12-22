@@ -17,7 +17,6 @@
     <div class="colophon">
       <span>&copy; 2024–{{ now.Year }} {{ .Site.Copyright | default .Site.Title }} · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a> · Views are my own</span>
       <nav aria-label="Footer">
-        <a href="{{ "posts/" | relURL }}">Articles</a>
         <a href="{{ "colophon/" | relURL }}">Colophon</a>
         {{ range .Site.Params.social }}<a href="{{ .link }}" rel="noopener me" target="_blank">{{ index (dict "github" "GitHub" "linkedin" "LinkedIn" "mastodon" "Mastodon") .name | default (.name | humanize) }}</a>{{ end }}
         {{ with .Site.Params.sourceCodeUrl }}<a href="{{ . }}" rel="noopener" target="_blank">Source</a>{{ end }}
