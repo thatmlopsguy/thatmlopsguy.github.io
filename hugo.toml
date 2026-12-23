@@ -138,6 +138,7 @@ points = [
   "Measurable improvements in uptime and incident resolution",
 ]
 
+# https://dashboardicons.com/icons
 [params.tools]
 label = "Hands-on experience with"
 
@@ -272,9 +273,9 @@ icon = "images/tools/pagerduty.svg"
 url = "https://www.pagerduty.com/"
 
 [[params.tools.items]]
-name = "Octopus Deploy"
-icon = "images/tools/octopusdeploy.svg"
-url = "https://octopus.com/"
+name = "Kyverno"
+icon = "images/tools/kyverno.svg"
+url = "https://kyverno.io/"
 
 [[params.tools.items]]
 name = "JFrog"
