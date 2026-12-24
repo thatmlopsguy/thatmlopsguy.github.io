@@ -5,16 +5,16 @@ description = 'At Intermedia Cloud Communications, a cloud contact center platfo
 role = 'Senior DevOps Engineer'
 period = 'Sep 2024 to Present'
 website = 'https://www.intermedia.com'
-tags = ['Azure', 'AWS', 'GCP', 'Cloudflare', 'Terraform', 'Crossplane', 'Ansible', 'Kubernetes', 'ArgoCD', 'Octopus Deploy', 'Kargo', 'Temporal', 'Grafana', 'Loki', 'VictoriaMetrics', 'Alertmanager', 'Azure Foundry', 'Pinecone', 'LiteLLM', 'Langfuse', 'ClickHouse', 'RabbitMQ', 'JFrog']
+tags = ['Azure', 'AWS', 'GCP', 'Cloudflare', 'Terraform', 'Crossplane', 'Ansible', 'Kubernetes', 'ArgoCD', 'Octopus Deploy', 'Kargo', 'Temporal', 'Grafana', 'Loki', 'VictoriaMetrics', 'Alertmanager', 'Azure Foundry', 'Pinecone', 'LiteLLM', 'AgentGateway', 'Langfuse', 'ClickHouse', 'RabbitMQ', 'JFrog']
 +++
 
 ## Multi-cloud ML migration
 
 I led the live migration of LLM/RAG-based ML services across Azure, AWS and on-premises Kubernetes clusters in multiple regions. I also manage day-2 operations at scale to keep those services highly available.
 
-## LLM gateway
+## AI gateway
 
-I implemented and manage the internal LLM gateway. It gives enterprise applications secure, efficient access to generative models on Azure Foundry, Google Vertex AI and AWS Bedrock.
+I implemented and manage the internal LLM and MCP gateway. It gives enterprise applications secure, efficient access to generative models on Azure Foundry, Google Vertex AI and AWS Bedrock.
 
 ## Observability
 

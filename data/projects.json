@@ -3,12 +3,12 @@
         {
             "name": "doKa seca",
             "url": "https://github.com/thatmlopsguy/dokaseca-control-plane",
-            "desc": "framework for bootstrapping cloud-native platforms using Kubernetes in Docker (Kind)"
+            "desc": "framework for bootstrapping cloud-native platforms using Kubernetes in Docker"
         },
         {
             "name": "github k8s operator",
             "url": "https://github.com/thatmlopsguy/github-k8s-operator",
-            "desc": "kubernetes operator for managing gitHub repositories"
+            "desc": "kubernetes operator for managing GitHub repositories"
         },
         {
             "name": "k8sResourceResizer",
